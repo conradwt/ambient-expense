@@ -1,0 +1,12 @@
+[project]
+name = "submission-frontend"
+version = "0.1.0"
+description = "FastAPI manager dashboard service for Ambient Expense agent"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.100.0",
+    "uvicorn>=0.20.0",
+    "google-adk>=0.5.0",
+    "google-cloud-aiplatform>=1.128.0",
+]
